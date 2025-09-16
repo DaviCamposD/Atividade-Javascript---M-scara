@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@300;400;500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <video autoplay muted loop>
+        <source src="mylivewallpapers.com-Bedroom-with-Fireplace-4K.mp4">
+    </video>
+
+    <div id="content">
+        <div id="conter">
+            <h6 id="titulo">FORMULARIO</h6>
+            <form action="" id="meuForm">
+                <label for="">Nome</label>
+                <input type="text" placeholder="Seu Nome">
+
+                <label for="">Endereço</label>
+                <input type="text" placeholder="Rua Afonco">
+
+                <label for="">CEP</label>
+                <input type="text" id="cep" oninput=mascara_cep() maxlength="10" placeholder="xx.xxx-xxx">
+
+                <label for="">CPF</label>
+                <input type="text" id="cpf" oninput=mascara_cpf() placeholder="xxx.xxx.xxx-xx" maxlength="14">
+
+                <label for="">TELEFONE</label>
+                <input type="tel" placeholder="(xx) x xxxx-xxxx" id="telefone" oninput=mascara_telefone()
+                    maxlength="14">
+
+                <label for="">CNPJ</label>
+                <input type="text" id="cnpj" oninput=mascara_cnpj() placeholder="xxx.xxx.xxx-xx" maxlength="18">
+
+                <label for="">CODIGO</label>
+                <input type="text" placeholder="xx_xx//xxx-xxx.9.xxx" id="codigo" oninput=mascara_codigo()
+                    maxlength="20">
+
+                <div><button type="submit">ENVIAR</button></div>
+            </form>
+
+
+
+        </div>
+    </div>
+
+</body>
+<script src="script.js"></script>
+
+</html>
